@@ -11,4 +11,4 @@ This is my college canteen app UI design project.
 Figma
 
 ## Figma Link
-Paste your Figma link here. 
+Paste your Figma lihttps://www.figma.com/design/zsPb74338nA9nWHNEe3V2B/Untitled?node-id=0-1&t=1ycoA7gC5JzOc68G-1nk here. 
